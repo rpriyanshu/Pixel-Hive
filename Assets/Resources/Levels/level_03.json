@@ -1,0 +1,41 @@
+{
+  "id": 3,
+  "name": "Mushroom",
+  "width": 24,
+  "height": 24,
+  "palette": ["#BDE8FF", "#2B2233", "#E8423F", "#FFFFFF", "#FFE7C2", "#7CC86A"],
+  "pixels": [
+    0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+    0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+    0,0,0,0,0,0,0,1,1,1,1,1,1,1,1,1,1,0,0,0,0,0,0,0,
+    0,0,0,0,0,0,0,1,1,1,1,1,1,1,1,1,1,0,0,0,0,0,0,0,
+    0,0,0,0,0,1,1,2,2,2,2,3,3,2,2,2,2,1,1,0,0,0,0,0,
+    0,0,0,0,0,1,1,2,2,2,2,3,3,2,2,2,2,1,1,0,0,0,0,0,
+    0,0,0,1,1,2,2,3,3,3,3,2,2,2,2,2,2,2,2,1,1,0,0,0,
+    0,0,0,1,1,2,2,3,3,3,3,2,2,2,2,2,2,2,2,1,1,0,0,0,
+    0,1,1,2,2,2,2,2,2,2,2,2,2,2,2,3,3,3,3,2,2,1,1,0,
+    0,1,1,2,2,2,2,2,2,2,2,2,2,2,2,3,3,3,3,2,2,1,1,0,
+    0,1,1,2,2,3,3,2,2,2,2,2,2,2,2,3,3,3,3,2,2,1,1,0,
+    0,1,1,2,2,3,3,2,2,2,2,2,2,2,2,3,3,3,3,2,2,1,1,0,
+    0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,0,
+    0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,0,
+    0,0,0,0,0,0,0,1,1,4,4,4,4,4,4,1,1,0,0,0,0,0,0,0,
+    0,0,0,0,0,0,0,1,1,4,4,4,4,4,4,1,1,0,0,0,0,0,0,0,
+    0,0,0,0,0,0,0,1,1,4,4,4,4,4,4,1,1,0,0,0,0,0,0,0,
+    0,0,0,0,0,0,0,1,1,4,4,4,4,4,4,1,1,0,0,0,0,0,0,0,
+    0,0,0,0,0,0,0,1,1,4,4,4,4,4,4,1,1,0,0,0,0,0,0,0,
+    0,0,0,0,0,0,0,1,1,4,4,4,4,4,4,1,1,0,0,0,0,0,0,0,
+    0,0,0,0,0,0,0,1,1,1,1,1,1,1,1,1,1,0,0,0,0,0,0,0,
+    0,0,0,0,0,0,0,1,1,1,1,1,1,1,1,1,1,0,0,0,0,0,0,0,
+    5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,
+    5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5
+  ],
+  "slots": 5,
+  "difficulty": 6,
+  "columns": [
+    {"boxes": [{"color": 0, "count": 12, "mystery": false}, {"color": 5, "count": 21, "mystery": false}, {"color": 0, "count": 18, "mystery": false}, {"color": 0, "count": 7, "mystery": false}, {"color": 2, "count": 12, "mystery": false}, {"color": 2, "count": 11, "mystery": false}, {"color": 1, "count": 13, "mystery": false}, {"color": 1, "count": 19, "mystery": false}, {"color": 0, "count": 12, "mystery": false}, {"color": 1, "count": 11, "mystery": false}, {"color": 0, "count": 6, "mystery": false}]},
+    {"boxes": [{"color": 5, "count": 11, "mystery": false}, {"color": 5, "count": 7, "mystery": false}, {"color": 4, "count": 7, "mystery": false}, {"color": 1, "count": 17, "mystery": false}, {"color": 1, "count": 10, "mystery": false}, {"color": 4, "count": 7, "mystery": false}, {"color": 0, "count": 17, "mystery": false}, {"color": 2, "count": 24, "mystery": false}, {"color": 0, "count": 17, "mystery": false}, {"color": 0, "count": 24, "mystery": false}]},
+    {"boxes": [{"color": 0, "count": 18, "mystery": false}, {"color": 5, "count": 9, "mystery": false}, {"color": 0, "count": 9, "mystery": false}, {"color": 0, "count": 18, "mystery": false}, {"color": 1, "count": 16, "mystery": false}, {"color": 2, "count": 6, "mystery": false}, {"color": 3, "count": 20, "mystery": false}, {"color": 0, "count": 14, "mystery": false}, {"color": 0, "count": 20, "mystery": false}, {"color": 3, "count": 6, "mystery": false}, {"color": 3, "count": 6, "mystery": false}]},
+    {"boxes": [{"color": 0, "count": 19, "mystery": false}, {"color": 1, "count": 19, "mystery": false}, {"color": 0, "count": 9, "mystery": false}, {"color": 1, "count": 19, "mystery": false}, {"color": 4, "count": 22, "mystery": false}, {"color": 2, "count": 9, "mystery": false}, {"color": 2, "count": 23, "mystery": false}, {"color": 0, "count": 12, "mystery": false}, {"color": 1, "count": 16, "mystery": false}, {"color": 2, "count": 3, "mystery": false}]}
+  ]
+}

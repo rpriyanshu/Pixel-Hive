@@ -1,0 +1,27 @@
+{
+  "id": 2,
+  "name": "Apple",
+  "width": 11,
+  "height": 11,
+  "palette": ["#D9F5C9", "#2F8A3B", "#5DC04A", "#2B2233", "#E8423F", "#FFFFFF"],
+  "pixels": [
+    0,0,0,0,0,0,0,0,0,0,0,
+    0,0,0,0,0,1,0,0,0,0,0,
+    0,0,0,0,1,2,0,0,0,0,0,
+    0,0,3,3,3,1,3,3,0,0,0,
+    0,3,4,4,4,4,4,4,3,0,0,
+    0,3,4,5,4,4,4,4,3,0,0,
+    0,3,4,4,4,4,4,4,3,0,0,
+    0,3,4,4,4,4,4,4,3,0,0,
+    0,0,3,4,4,4,4,3,0,0,0,
+    0,0,0,3,3,3,3,0,0,0,0,
+    0,0,0,0,0,0,0,0,0,0,0
+  ],
+  "slots": 5,
+  "difficulty": 0,
+  "columns": [
+    {"boxes": [{"color": 0, "count": 18, "mystery": false}, {"color": 0, "count": 22, "mystery": false}, {"color": 0, "count": 13, "mystery": false}]},
+    {"boxes": [{"color": 0, "count": 17, "mystery": false}, {"color": 1, "count": 3, "mystery": false}, {"color": 2, "count": 1, "mystery": false}, {"color": 5, "count": 1, "mystery": false}]},
+    {"boxes": [{"color": 3, "count": 14, "mystery": false}, {"color": 3, "count": 5, "mystery": false}, {"color": 4, "count": 18, "mystery": false}, {"color": 4, "count": 9, "mystery": false}]}
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": 1,
+  "name": "Heart",
+  "width": 9,
+  "height": 9,
+  "palette": ["#FFE3EC", "#2B2233", "#E8423F", "#FFFFFF"],
+  "pixels": [
+    0,0,0,0,0,0,0,0,0,
+    0,0,1,1,0,1,1,0,0,
+    0,1,2,2,1,2,2,1,0,
+    0,1,2,3,2,2,2,1,0,
+    0,1,2,2,2,2,2,1,0,
+    0,0,1,2,2,2,1,0,0,
+    0,0,0,1,2,1,0,0,0,
+    0,0,0,0,1,0,0,0,0,
+    0,0,0,0,0,0,0,0,0
+  ],
+  "slots": 5,
+  "difficulty": 0,
+  "columns": [
+    {"boxes": [{"color": 0, "count": 15, "mystery": false}, {"color": 0, "count": 7, "mystery": false}, {"color": 2, "count": 13, "mystery": false}, {"color": 3, "count": 1, "mystery": false}]},
+    {"boxes": [{"color": 1, "count": 9, "mystery": false}, {"color": 1, "count": 7, "mystery": false}, {"color": 2, "count": 4, "mystery": false}]},
+    {"boxes": [{"color": 0, "count": 10, "mystery": false}, {"color": 0, "count": 15, "mystery": false}]}
+  ]
+}
