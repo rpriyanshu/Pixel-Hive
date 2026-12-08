@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a848490e481f549e89b87430cec29df1, type: 3}
+  m_Name: AudioLibrary
+  m_EditorClassIdentifier: PixelHive.Game::PixelHive.Game.AudioLibrary
+  music: {fileID: 8300000, guid: 514a3ced75f4c47d2b92d4d9dcfac07a, type: 3}
+  musicVolume: 0.32
+  effectsVolume: 0.75
+  click: {fileID: 8300000, guid: 483d308da78c94050af4232ef9d61dd8, type: 3}
+  crateSlot: {fileID: 8300000, guid: 847d7ca25d4534cc4b9aa761e9e61e97, type: 3}
+  pixelPick: {fileID: 8300000, guid: d8ab221ddaf26472aa73ca515bcc00df, type: 3}
+  deliverChime: {fileID: 8300000, guid: 54e3adced20fd4631a56f3d585e7093f, type: 3}
+  crateDone: {fileID: 8300000, guid: 43d266fa408e54fc8b825dc6f71fcb98, type: 3}
+  levelWin: {fileID: 8300000, guid: 5a7788778e64548ec954ef131cb1a324, type: 3}
+  levelLose: {fileID: 8300000, guid: 818374499283e4084b3f042f47f02fc6, type: 3}
+  booster: {fileID: 8300000, guid: ed52a6520da104cbe8cc6bfc15461c83, type: 3}
+  error: {fileID: 8300000, guid: 297996d7a3e9544218cca158289ea240, type: 3}
+  star: {fileID: 8300000, guid: 0201fb3c4ca954404827a51542bc7575, type: 3}
+  popupWhoosh: {fileID: 8300000, guid: 8b6a20395a9344d859e266133b4f28d8, type: 3}
+  beeHome: {fileID: 8300000, guid: f1e1b189736bf4ef99630ec368f201e3, type: 3}

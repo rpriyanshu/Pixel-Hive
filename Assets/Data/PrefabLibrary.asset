@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c9b6f44395d3b4a0d9acf25d3d259a95, type: 3}
+  m_Name: PrefabLibrary
+  m_EditorClassIdentifier: PixelHive.Game::PixelHive.Game.PrefabLibrary
+  bee: {fileID: 6181806910152451715, guid: af8a71686c71d431e890671980ed94c5, type: 3}
+  crate: {fileID: 5700113067360688191, guid: 629e1323077e4472ea5f0e281599f2cf, type: 3}
+  button: {fileID: 8329323021119862251, guid: 40067d549b5eb425892c9dc381513680, type: 3}
+  popup: {fileID: 3441370755664501816, guid: b98838ecf35f646248e8e3c94ae14af5, type: 3}
+  slot: {fileID: 249288567067815606, guid: 272faebf2015d46bbb8a023f9a366d65, type: 3}
+  particle: {fileID: 8562690621974568230, guid: 754a0420029634ada8124dc3847d5690, type: 3}
+  cloud: {fileID: 2520926207155450800, guid: f12360f82110c4623a21b7b0418da4aa, type: 3}
