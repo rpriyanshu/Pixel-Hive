@@ -1,0 +1,21 @@
+{
+    "name": "PixelHive.Editor",
+    "rootNamespace": "PixelHive.EditorTools",
+    "references": [
+        "PixelHive.Core",
+        "PixelHive.Game",
+        "UnityEngine.UI",
+        "Unity.InputSystem"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
