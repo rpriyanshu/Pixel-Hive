@@ -46,7 +46,6 @@ namespace PixelHive.Game
             QualitySettings.vSyncCount = 0;
             Perf.Init();             // 60 fps target + Lite mode on older devices
             Haptics.EnsurePermission();
-            Input.multiTouchEnabled = false; // one finger at a time: no accidental double taps
             Screen.sleepTimeout = SleepTimeout.NeverSleep;
             Sfx.Init(this, _audio);
 
@@ -67,11 +66,23 @@ namespace PixelHive.Game
                 es.AddComponent<StandaloneInputModule>();
 #endif
             }
+            SingleTouch();
 
             ApplyScreen();
         }
 
         private void Start() => ShowMenu();
+
+        /// <summary>One finger at a time: a second finger can't press another crate or button mid-tap.</summary>
+        private static void SingleTouch()
+        {
+#if ENABLE_INPUT_SYSTEM
+            var module = FindAnyObjectByType<UnityEngine.InputSystem.UI.InputSystemUIInputModule>();
+            if (module != null) module.pointerBehavior = UnityEngine.InputSystem.UI.UIPointerBehavior.SingleUnifiedPointer;
+#else
+            Input.multiTouchEnabled = false;
+#endif
+        }
 
         /// <summary>
         /// Responds to resolution / safe-area changes at runtime (foldables, split-screen, the editor Game view).
