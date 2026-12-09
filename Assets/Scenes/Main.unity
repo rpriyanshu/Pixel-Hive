@@ -323,6 +323,7 @@ MonoBehaviour:
   _audio: {fileID: 11400000, guid: a7f5d39bbbe4a4d02a6f76e3003aac8c, type: 2}
   _config: {fileID: 11400000, guid: b65e3385275e54146850d4da2aceb9bb, type: 2}
   _prefabs: {fileID: 11400000, guid: 1a2273fd39f164c74860ee4ebdaddc86, type: 2}
+  _levels: {fileID: 11400000, guid: ca9aa13ec71e2417baa10e52ac3f6529, type: 2}
   _scaler: {fileID: 2125100182}
   _backdrop: {fileID: 1904305884}
   _safe: {fileID: 1550686397}

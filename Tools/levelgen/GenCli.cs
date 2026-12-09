@@ -2,7 +2,7 @@
 // solver that validates levels is the exact same code the game runs.
 //
 //   mcs -out:gen.exe Tools/levelgen/GenCli.cs Assets/Scripts/Core/*.cs
-//   mono gen.exe Tools/levelgen/out Assets/Resources/Levels
+//   mono gen.exe Tools/levelgen/out Tools/levelgen/levels   (then Pixel Hive > Levels > Import in Unity)
 using System;
 using System.Collections.Generic;
 using System.Globalization;
@@ -19,7 +19,7 @@ public static class GenCli
     public static int Main(string[] args)
     {
         string inDir = args.Length > 0 ? args[0] : "Tools/levelgen/out";
-        string outDir = args.Length > 1 ? args[1] : "Assets/Resources/Levels";
+        string outDir = args.Length > 1 ? args[1] : "Tools/levelgen/levels";
         int only = args.Length > 2 ? int.Parse(args[2]) : 0;
         Directory.CreateDirectory(outDir);
 

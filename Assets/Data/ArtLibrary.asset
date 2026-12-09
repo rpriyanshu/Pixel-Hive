@@ -12,15 +12,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f4f7753c680c1472096e47e12c4b5bb2, type: 3}
   m_Name: ArtLibrary
   m_EditorClassIdentifier: PixelHive.Game::PixelHive.Game.ArtLibrary
-  button: {fileID: 21300000, guid: 19182d191b211444a8440cc34913007a, type: 3}
-  crate: {fileID: 21300000, guid: c28a2f6b4e9a640c7ba4acde027f23ea, type: 3}
-  slot: {fileID: 21300000, guid: a8f387b3c352c48229bdd52b784e291f, type: 3}
-  panel: {fileID: 21300000, guid: 1e1919f1d92ac467b946c2acb1f594d4, type: 3}
-  frame: {fileID: 21300000, guid: a050174bd275341a5acf3c0123d7fc5b, type: 3}
-  rounded12: {fileID: 21300000, guid: 3d148858262a443ce8710c85f19db50e, type: 3}
-  rounded30: {fileID: 21300000, guid: 58a1a0ece32e14a039cff006242ef4b2, type: 3}
-  rounded36: {fileID: 21300000, guid: 583d6409f75ac4a869bc25c39f1284f7, type: 3}
-  rounded40: {fileID: 21300000, guid: f19cd91bfb47d4b6fa9186bdcd2bb927, type: 3}
   icons:
   - {fileID: 21300000, guid: 49ef6b5e6587d4b5ca49ecc4a2ec566f, type: 3}
   - {fileID: 21300000, guid: 3233d248a613d4c43a86a8f373c017e2, type: 3}
@@ -42,20 +33,7 @@ MonoBehaviour:
   - {fileID: 21300000, guid: b260c2173eaa845968568e9c4f819ee1, type: 3}
   - {fileID: 21300000, guid: 33cb20b0ed2f24c458fea6041012df3a, type: 3}
   - {fileID: 21300000, guid: 591ddce0cbb8f44d6ae5bb06f4e0863a, type: 3}
-  beeBody: {fileID: 21300000, guid: f75d1bccfaa5e4a20a74f3cd6de72d21, type: 3}
-  beeWing: {fileID: 21300000, guid: 2dcdc9d32e40144d7bdd7bc3acbd00d5, type: 3}
-  hive: {fileID: 21300000, guid: 714bf6566e3134daa9dbce637980cfde, type: 3}
   circle: {fileID: 21300000, guid: ad850aae7d4e444d8a67919f8ab00043, type: 3}
-  glow: {fileID: 21300000, guid: b807a380ca90543d996dedae067152c4, type: 3}
   hex: {fileID: 21300000, guid: bb8c0352042b64eabb80dff7c2f96eb7, type: 3}
   sparkle: {fileID: 21300000, guid: f92cdcb7d792a43ae8be8c4904bab66c, type: 3}
   square: {fileID: 21300000, guid: 5108a9ac6af104b47b47b130a2474c7c, type: 3}
-  star: {fileID: 21300000, guid: 8d20a02a4701a4e0489bb6d562f84966, type: 3}
-  shine: {fileID: 21300000, guid: 120cd53e4bdd14efeba931836b22750c, type: 3}
-  cloud: {fileID: 21300000, guid: ff13f200d68ef4d6989aef5a573f3204, type: 3}
-  hills: {fileID: 21300000, guid: 3f1add74e8b32437489f2e7ffabaa486, type: 3}
-  grassEdge: {fileID: 21300000, guid: 59ea782454c6e4dc39ae0a6412755654, type: 3}
-  sky: {fileID: 2800000, guid: 63fe53667b9fa40fba86a0217ee96b79, type: 3}
-  soil: {fileID: 2800000, guid: d8597951dcc8e4d158f50760feecb9c7, type: 3}
-  honeycomb: {fileID: 2800000, guid: 664d752b21ea64eb688ded5381117d53, type: 3}
-  font: {fileID: 12800000, guid: e1b9f678b3b9148828142fe64c085068, type: 3}

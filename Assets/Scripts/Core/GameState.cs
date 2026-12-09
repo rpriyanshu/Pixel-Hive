@@ -80,8 +80,6 @@ namespace PixelHive.Core
         /// <summary>Deep copy without event subscribers (used by the solver and shuffle validation).</summary>
         public GameState Clone() => new GameState(this);
 
-        // ---------------------------------------------------------------- queries
-
         public bool IsWon => Board.Remaining == 0;
 
         public int FreeSlot()
@@ -120,8 +118,6 @@ namespace PixelHive.Core
         }
 
         public Box Front(int column) => Columns[column].Count > 0 ? Columns[column][0] : null;
-
-        // ---------------------------------------------------------------- actions
 
         /// <summary>Moves the front box of a column into the first free slot. Returns the slot or -1.</summary>
         public int Tap(int column)

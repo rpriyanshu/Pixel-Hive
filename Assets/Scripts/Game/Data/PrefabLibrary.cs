@@ -6,14 +6,30 @@ namespace PixelHive.Game
     [CreateAssetMenu(fileName = "PrefabLibrary", menuName = "Pixel Hive/Prefab Library")]
     public sealed class PrefabLibrary : ScriptableObject
     {
-        public static PrefabLibrary Current { get; set; }
+        [Header("Screens")]
+        public MenuScreen menuScreen;
+        public GameController gameScreen;
+        public Scenery menuScenery;
+        public Scenery gameScenery;
 
-        public Bee bee;
+        [Header("Popups")]
+        public VictoryPopup victory;
+        public DefeatPopup defeat;
+        public InfoPopup info;
+        public SettingsPopup settings;
+        public GalleryPopup gallery;
+        public PicturePopup picture;
+        public LevelSelectPopup levelSelect;
+        public FreePickPopup freePick;
+
+        [Header("Widgets")]
         public BoxView crate;
-        public JuicyButton button;
-        public PopupShell popup;
         public Image slot;
+        public GalleryCell galleryCell;
+        public LevelButton levelButton;
+
+        [Header("Gameplay")]
+        public Bee bee;
         public Image particle;
-        public Image cloud;
     }
 }

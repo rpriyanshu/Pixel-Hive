@@ -12,10 +12,21 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c9b6f44395d3b4a0d9acf25d3d259a95, type: 3}
   m_Name: PrefabLibrary
   m_EditorClassIdentifier: PixelHive.Game::PixelHive.Game.PrefabLibrary
-  bee: {fileID: 6181806910152451715, guid: af8a71686c71d431e890671980ed94c5, type: 3}
+  menuScreen: {fileID: 1723558672326495947, guid: 041687725e7ec4d1da643d6bc0140b1e, type: 3}
+  gameScreen: {fileID: 4113907826276482374, guid: 9ab2ba3e30d684b308e4bb1c91553af7, type: 3}
+  menuScenery: {fileID: 3157659699957321406, guid: b6fa854c122e24f1aa26472279d76065, type: 3}
+  gameScenery: {fileID: 6980441394437788290, guid: 70cfe85b7f2c94e0aa59680e39d9db3b, type: 3}
+  victory: {fileID: 5609037184657485832, guid: 62150d0e5cf10402f8c9f65937ce2e92, type: 3}
+  defeat: {fileID: 4058962544782769615, guid: eb11af34f969840abbf97d600661cc81, type: 3}
+  info: {fileID: 7550797872869616351, guid: cdff441975a6b456db52bdd239893714, type: 3}
+  settings: {fileID: 2964415016274634036, guid: 1317f09f5622b42d2a7def0a12ad9e81, type: 3}
+  gallery: {fileID: 5447952623441540889, guid: 574aae31782d2476f830c6f731f4f788, type: 3}
+  picture: {fileID: 3247278403188017427, guid: b7338289c5fd1473881d9a39c05db511, type: 3}
+  levelSelect: {fileID: 7900101572356811015, guid: 7826a568fc9f040389bd07568c0aef83, type: 3}
+  freePick: {fileID: 1554340097891011684, guid: 9149ff150a72049248a36ed41f0053a6, type: 3}
   crate: {fileID: 5700113067360688191, guid: 629e1323077e4472ea5f0e281599f2cf, type: 3}
-  button: {fileID: 8329323021119862251, guid: 40067d549b5eb425892c9dc381513680, type: 3}
-  popup: {fileID: 3441370755664501816, guid: b98838ecf35f646248e8e3c94ae14af5, type: 3}
   slot: {fileID: 249288567067815606, guid: 272faebf2015d46bbb8a023f9a366d65, type: 3}
+  galleryCell: {fileID: 8020727229600631536, guid: 1334bfb8c24714629b7cb1a18530b42a, type: 3}
+  levelButton: {fileID: 6115312834693879072, guid: f5047d9b7c3424653998c8cb0f135cc5, type: 3}
+  bee: {fileID: 6181806910152451715, guid: af8a71686c71d431e890671980ed94c5, type: 3}
   particle: {fileID: 8562690621974568230, guid: 754a0420029634ada8124dc3847d5690, type: 3}
-  cloud: {fileID: 2520926207155450800, guid: f12360f82110c4623a21b7b0418da4aa, type: 3}

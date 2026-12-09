@@ -24,22 +24,22 @@ namespace PixelHive.Game
         public AudioClip popupWhoosh;
         public AudioClip beeHome;
 
-        public AudioClip Get(Sfx.Kind kind)
+        public AudioClip Get(Sound sound)
         {
-            switch (kind)
+            switch (sound)
             {
-                case Sfx.Kind.Click: return click;
-                case Sfx.Kind.Slot: return crateSlot;
-                case Sfx.Kind.Pick: return pixelPick;
-                case Sfx.Kind.Deliver: return deliverChime;
-                case Sfx.Kind.BoxDone: return crateDone;
-                case Sfx.Kind.Win: return levelWin;
-                case Sfx.Kind.Lose: return levelLose;
-                case Sfx.Kind.Booster: return booster;
-                case Sfx.Kind.Error: return error;
-                case Sfx.Kind.Star: return star;
-                case Sfx.Kind.Whoosh: return popupWhoosh;
-                case Sfx.Kind.BeeHome: return beeHome;
+                case Sound.Click: return click;
+                case Sound.Slot: return crateSlot;
+                case Sound.Pick: return pixelPick;
+                case Sound.Deliver: return deliverChime;
+                case Sound.BoxDone: return crateDone;
+                case Sound.Win: return levelWin;
+                case Sound.Lose: return levelLose;
+                case Sound.Booster: return booster;
+                case Sound.Error: return error;
+                case Sound.Star: return star;
+                case Sound.Whoosh: return popupWhoosh;
+                case Sound.BeeHome: return beeHome;
                 default: return null;
             }
         }

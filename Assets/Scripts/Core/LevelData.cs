@@ -3,9 +3,8 @@ using System;
 namespace PixelHive.Core
 {
     /// <summary>
-    /// Serialized level definition. Loaded from JSON (Resources/Levels/level_XX.json) via JsonUtility.
-    /// Pixels are row-major, y = 0 is the TOP row of the picture; the BOTTOM row (y = Height-1) is the
-    /// open edge the bees start eating from.
+    /// A level as written by the generator (JSON) and stored in a LevelAsset. Pixels are row-major with
+    /// y = 0 at the TOP; the bottom row is the open edge the bees start eating from.
     /// </summary>
     [Serializable]
     public sealed class LevelData
@@ -16,12 +15,11 @@ namespace PixelHive.Core
         public int height;
         /// <summary>Palette as hex strings ("#RRGGBB"). Pixel values index into this.</summary>
         public string[] palette;
-        /// <summary>Palette index per cell. Length = width * height.</summary>
+        /// <summary>Palette index per cell, -1 = transparent.</summary>
         public int[] pixels;
         public int slots = 5;
         public ColumnData[] columns;
 
-        /// <summary>Solver-measured metadata written by the level generator (informational).</summary>
         public int difficulty;
 
         public int CellCount => width * height;

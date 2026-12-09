@@ -103,7 +103,7 @@ namespace PixelHive.Tests
         [Test]
         public void AllShippedLevelsAreSolvableAndConsistent()
         {
-            var dir = Path.Combine(UnityEngine.Application.dataPath, "Resources/Levels");
+            var dir = Path.Combine(UnityEngine.Application.dataPath, "../Tools/levelgen/levels");
             var files = Directory.GetFiles(dir, "level_*.json");
             Assert.AreEqual(30, files.Length);
             foreach (var f in files)

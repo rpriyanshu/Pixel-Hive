@@ -13,11 +13,8 @@ namespace PixelHive.Core
     }
 
     /// <summary>
-    /// Depth-first search over column taps with memoisation. Between taps the state is settled
-    /// (all possible bees dispatched), which is what a patient player gets by waiting, so any
-    /// solution found here can be reproduced by hand.
-    /// Used for: level validation (editor menu + CI tool), difficulty scoring, and making the Shuffle
-    /// booster never deal an unwinnable layout.
+    /// Depth-first search over column taps with memoisation. Between taps the state is settled (all possible
+    /// bees dispatched), which is what a patient player gets by waiting, so any solution can be played by hand.
     /// </summary>
     public static class Solver
     {
@@ -78,10 +75,7 @@ namespace PixelHive.Core
             return list;
         }
 
-        /// <summary>
-        /// Difficulty probe: plays many games with a noisy greedy policy and returns the win rate (0..1).
-        /// Low win rate = punishing level.
-        /// </summary>
+        /// <summary>Difficulty probe: win rate (0..1) of a noisy greedy player over many games.</summary>
         public static float GreedyWinRate(LevelData level, int games, int seed, float noise = 0.35f)
         {
             var rng = new Random(seed);

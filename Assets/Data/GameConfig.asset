@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9e79baaa16b3f4675ac544b13d7a81fc, type: 3}
   m_Name: GameConfig
   m_EditorClassIdentifier: PixelHive.Game::PixelHive.Game.GameConfig
-  beeSpeed: 173
+  beeSpeed: 190
   beeSize: 52
   dispatchInterval: 0.3
   firstBeeDelay: 0.25

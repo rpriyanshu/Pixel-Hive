@@ -8,9 +8,8 @@ using UnityEngine;
 namespace PixelHive.EditorTools
 {
     /// <summary>
-    /// One-time project setup so the repo opens and builds with zero manual steps:
-    /// creates the (empty) Main scene, registers it in Build Settings, sets portrait + Android identifiers.
-    /// Everything in the game is created from code at runtime (see App.cs).
+    /// Keeps a fresh clone buildable without manual steps: Main scene in Build Settings, portrait, Android
+    /// identifiers and player settings.
     /// </summary>
     [InitializeOnLoad]
     public static class ProjectSetup
@@ -22,10 +21,7 @@ namespace PixelHive.EditorTools
             EditorApplication.delayCall += EnsureSetup;
         }
 
-        /// <summary>
-        /// Android settings for the widest device reach and smooth frame pacing: IL2CPP (fast AOT code),
-        /// 32+64-bit ARM, Android 7.0+, Swappy frame pacing, engine code stripping.
-        /// </summary>
+        /// <summary>IL2CPP, 32 + 64-bit ARM, Android 7.0+, frame pacing, engine code stripping.</summary>
         private static void ApplyAndroidSettings()
         {
             var android = UnityEditor.Build.NamedBuildTarget.Android;
@@ -47,14 +43,6 @@ namespace PixelHive.EditorTools
         public static void EnsureSetup()
         {
             if (EditorApplication.isPlayingOrWillChangePlaymode) return;
-
-            if (!File.Exists(ScenePath))
-            {
-                Directory.CreateDirectory("Assets/Scenes");
-                var scene = EditorSceneManager.NewScene(NewSceneSetup.EmptyScene, NewSceneMode.Single);
-                EditorSceneManager.SaveScene(scene, ScenePath);
-                AssetDatabase.Refresh();
-            }
 
             var scenes = EditorBuildSettings.scenes;
             if (scenes.Length == 0 || scenes[0].path != ScenePath)
@@ -106,22 +94,21 @@ namespace PixelHive.EditorTools
             else Debug.LogError($"[Pixel Hive] Build failed: {report.summary.result}. Is Android Build Support installed?");
         }
 
-        /// <summary>Runs the solver over every level and logs solvability + difficulty.</summary>
-        [MenuItem("Pixel Hive/Validate All Levels")]
+        /// <summary>Runs the solver over every level and logs solvability and difficulty.</summary>
+        [MenuItem("Pixel Hive/Levels/Validate All")]
         public static void ValidateLevels()
         {
+            var catalog = LevelImporter.LoadCatalog();
             int ok = 0;
-            for (int i = 1; i <= 30; i++)
+            for (int i = 1; i <= catalog.Count; i++)
             {
-                var ta = Resources.Load<TextAsset>($"Levels/level_{i:00}");
-                if (ta == null) { Debug.LogError($"Level {i} missing"); continue; }
-                var level = JsonUtility.FromJson<LevelData>(ta.text);
+                var level = catalog.Get(i);
                 var r = Solver.Solve(level, 200000);
                 float wr = Solver.GreedyWinRate(level, 60, i);
                 if (r.Solvable) ok++;
                 Debug.Log($"Level {i:00} {level.name,-12} solvable={r.Solvable} nodes={r.NodesExplored} greedyWinRate={wr:0.00}");
             }
-            Debug.Log($"[Pixel Hive] {ok}/30 levels solvable with their slot count.");
+            Debug.Log($"[Pixel Hive] {ok}/{catalog.Count} levels solvable with their slot count.");
         }
 
         [MenuItem("Pixel Hive/Reset Player Progress")]
